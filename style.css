@@ -1,0 +1,1461 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #F5F5F5;
+}
+*{
+    font-family: sans-serif;
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+    text-decoration: none;
+}
+#repeatNAV {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+.navbar {
+   width: 100%;
+   height: 60px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    /* position: sticky;
+    top: 0%;
+    z-index: 99; */
+}
+.navbar .logo{
+    position: absolute;
+    right: 90%;
+}
+.navbar .SB{
+    width: 50%;
+    height: 40px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   border-radius: 999px;
+}
+.SB i{
+    font-size: 18px;
+    font-weight: bold;
+    position: absolute;
+    left: 26%;
+}
+.SB p{
+    color: gray;
+    font-size: 18px;
+}
+.icon{
+    color: yellow;
+    width: 5%;
+    height: 40px;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.icon i{
+font-size: 28px;
+color: yellow;
+font-size: 15px;
+font-weight: bold;
+}
+.response{
+     color: yellow;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    left: 92%;
+    display: none;
+}
+.contentbar{
+    width: 100%;
+height: 55px;
+background-color: yellow;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 15px;
+gap: 15px;
+font-weight: bold;
+}
+.contentbar a{
+    display: flex;
+color:black;
+font-size: 15px;
+text-decoration: none;
+margin-left: 6px;
+}
+.contentbar i{
+    font-size: 20px;
+    color:black;
+    font-weight: bold;
+    display: none;
+}
+
+.disclaimer{
+ width: 100%;
+   height: 38px;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.disclaimer a{
+    color: yellow;
+    size: 15px;
+    text-decoration: none;
+}
+.content {
+    width: 670px;
+    height: 400px;
+    padding: 25px;
+    box-sizing: border-box;
+    display: flex;
+    gap: 10px;
+}
+.bigphoto {
+    width: calc(50% - 5px);
+    height: 100%;
+}
+
+.smallphoto {
+    width: calc(50% - 5px);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.content img {
+    width: 100%;
+    display: flex;
+}
+
+.bigphoto img {
+    height: 100%;
+}
+.logo{
+    width: 120px;
+    height: 39px;
+    margin: 4px;
+}
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 7px;
+}
+.navbar div img{
+    width: 100%;
+    height: 100%;
+}
+.hero-section{
+    width: 100%;
+    height: 640px;
+    display: flex;
+    gap: 8px;
+    padding: 15px;
+}
+.child{
+    width: 50%;
+    height: 600px;
+}
+.child1{
+    width: 50%;
+    height: 600px;
+    gap: 8px;
+   display: flex;
+   flex-direction: column;
+}
+.SB{
+    width: 100%;
+    height: 200px;
+}
+.SB1{
+      width: 100%;
+    height: 200px;
+}
+.SB2{
+     width: 100%;
+    height: 200px;
+}
+.hero-section div img{
+    width: 100%;
+    height: 100%;
+ border-radius: 12px;
+}
+.cards{
+    width: 100%;
+    height: 450px;
+    display: flex;
+   align-items: center;
+   gap: 15px;
+}
+.card{
+    position: relative;
+width: 19%;
+height: 90%;
+border-radius: 20px;  
+margin: 3px;
+pad: 35px;
+display: flex;
+align-items: center;
+flex-direction: column;
+gap: 7px;
+padding-left: 5px;
+padding-right: 5px;
+transition: transform 0.3s ease-in,  box-shadow 0.3s ease;
+}
+.card img{
+    width: 97%;
+    height: 50%;
+    margin: 6px;
+}
+.card h3{
+    width: 97%;
+    height: 15%;
+    font-size: 20px;
+    font-weight: bold;
+}
+.card p{
+    width: 97%;
+    height: 10%;
+    font-size: 14px;
+    color: grey;
+    text-decoration: line-through;
+
+}
+.card span{
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+}
+.card button{
+    width: 97%;
+    height: 12%;
+    border-radius: 20px;
+    background-color:black;
+    color: white;
+    padding: 12px;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease-out;
+}
+button a{
+    color: white;
+    font-size: 20px;
+}
+.card:hover{
+    transform: translatey(-15px);
+     box-shadow: 0 10px 25px rgba(33, 26, 24, 0.20);
+}
+.card1:hover{
+    transform: translatey(-15px);
+     box-shadow: 0 10px 25px rgba(33, 26, 24, 0.20);
+}
+button:hover{
+    background-color: yellow;
+    color: black;
+    border-radius: 30px;
+}
+.sale {
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+    justify-content: center;
+    width: 25%;
+    height: 25px;
+    background-color: yellow;
+    font-size: 12px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    z-index: 1;
+}
+.out{ display: flex;
+    align-items: center;
+    border-radius: 15px;
+    justify-content: center;
+    width: 28%;
+    height: 25px;
+    background-color:red;
+    font-size: 12px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    z-index: 1;
+}
+ .card1{
+     position: relative;
+width: 19%;
+height: 90%;  
+margin: 3px;
+pad: 35px;
+display: flex;
+align-items: center;
+flex-direction: column;
+gap: 7px;
+padding-left: 5px;
+padding-right: 5px;
+transition: transform 0.3s ease-in,  box-shadow 0.3s ease;
+}
+.card1 img{
+    width: 97%;
+    height: 50%;
+    margin: 6px;
+}
+.card1 h3{
+    width: 97%;
+    height: 15%;
+    font-size: 20px;
+    font-weight: bold;
+}
+.card1 p{
+    width: 97%;
+    height: 10%;
+    font-size: 14px;
+    color: grey;
+    text-decoration: line-through;
+
+}
+.card1 span{
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+}
+.card1 button{
+    width: 97%;
+    height: 12%;
+    border-radius: 20px;
+    background-color:black;
+    color: white;
+    padding: 12px;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease-out;
+}
+.footer{
+    width: 100%;
+    height: 400px;
+    border: solid 3px black; 
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 7px;
+    background-color:black;
+}
+.a{
+    width: 33%;
+    height: 398px;
+    border: solid 3px black;
+    background-color:black;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.b{
+ width: 16%;
+    height: 398px;
+    border: solid 3px black;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+.c{
+    width: 16%;
+    height: 398px;
+    background-color: black;
+     display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.d{
+ width: 33%;
+    height: 398px;
+    border: solid 3px black;
+    background-color:black;
+    gap: 20px;
+}
+.logo2{
+    width: 35%;
+    height: 75px;
+    margin: 25px;
+    margin-right: 18px;
+}
+.logo2 img{
+    width: 100%;
+    height: 100%;
+    margin-top: 7px;
+    margin-right: 7px;
+}
+.footer p{
+    font-size: 20px;
+    color:yellow;
+
+}
+.icons1{
+    display: flex;
+    gap: 8px;
+ font-size: 25px;
+ color: yellow;
+}
+.b h3{
+    font-size: 25px;
+    color: yellow;
+    font-weight: bold;
+    margin: 18px;
+    font-size: 25px;
+}
+.b{
+    font-size: 20px;
+    color: yellow;
+}
+.c h3{
+    font-size: 25px;
+    color: yellow;
+    font-weight: bold;
+    margin: 18px;
+    font-size: 25px;
+}
+.c{
+    font-size: 20px;
+    color: yellow;
+}
+.d h3{ 
+    color: yellow;
+    font-size: 20px;
+    margin: 18px;
+}
+.d input{
+padding: 6px 12px;
+border-radius: 6px;
+border: none;
+}
+.d input[type="submit"]{
+    background-color: yellow;
+    color: black;
+    border: none;
+    font-weight: bold;
+    
+}
+.arrowup{
+    width: 50px;
+    height: 50px;
+    background-color: yellow;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-behavior: smooth;
+}
+.arrowup i{
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+.trust{
+    width: 100%;
+    height: 130px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.h{
+    width: 60%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.h h1{
+      color: black;
+    font-size: 35px;
+}
+.p{
+    width: 75%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.p p{
+    color: black;
+    font-size: 22px;
+}
+.proves{
+    height: 250px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.prove{
+    width: 17%;
+    height: 98%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 6px;
+    padding: 7px;
+}
+.prove i{
+   color: none;
+    font-size: 40px;
+}
+.prove h1{
+      color: black;
+    font-size: 25px;
+    text-align: center;
+}
+.prove p{
+      color: black;
+    font-size: 15px;
+}
+.flash{
+    position: relative;
+    width: 100%;
+    height: 90px;
+    padding: 7px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.flash p{
+    position: absolute;
+    top: 25px;
+    padding: 6px;
+    color: black;
+    font-size: 40px;
+}
+.testimonial{
+width: 100%;
+height: 500px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 10px;
+padding: 10px;
+}
+.T{
+    width: 30%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.T p{
+    color: black;
+    font-size: 40px;
+}
+.review{
+    width: 100%;
+    height: 85%;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+.Review{
+    padding: 10px;
+    width: 33%;
+    height: 99%;
+    gap: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   transition: transform 0.3s ease-in,  box-shadow 0.3s ease;
+}
+.Review:hover{
+      transform: translatey(-15px);
+     box-shadow: 0 10px 25px rgba(33, 26, 24, 0.20);
+}
+.Review .pic{
+    height: 25%;
+    width: 25%;
+    border-radius: 50%;
+}
+.pic img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+.stars{
+    height: 10%;
+    width: 25%;
+    display: flex;
+    gap: 5px;
+}
+.Review h3{
+    font-size: 25px;
+    color: black;
+}
+.Review i{
+    font-size: 18px;
+    color: yellow;
+}
+.Review p{
+    color: black;
+    font-size: 20px;
+}
+.lastpic{
+    width: 100%;
+    height: 500px;
+    padding: 10px;
+}
+.lastpic img{
+    height: 100%;
+    width: 100%;
+}
+.catchline{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.catchline p{
+    position: absolute;
+    left: 5px;
+    font-size: 15px;
+}
+.product{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+.PP{
+height: 100%;
+width: 48%;
+border-radius: 25px;
+}
+.PP img{
+height: 100%;
+width: 100%;
+border-radius: 25px;
+}
+.Pdetail{
+    height: 100%;
+width: 50%;
+gap: 7px;
+padding: 5px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.Pdetail h1{
+    color: black;
+    font-size: 25px;
+}
+.detail1{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+.star i{
+    color: yellow;
+}
+.price{
+    width: 100%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+}
+.price p{
+font-size: 20px;
+font-weight: bold;
+}
+.price span{
+    font-size: 14px;
+    color: grey;
+    text-decoration: line-through;  
+}
+.save{
+    width: 100%;
+    height: 30px;
+    display: flex;
+    gap: 5px;
+}
+.sav{
+    height: 30px;
+    width: 22%;
+    display: flex;
+    align-items: center;
+}
+.sav p{
+    font-size: 15px;
+}
+.of{
+    height: 30px;
+    width: 30%;
+    display: flex;
+    align-items: center; 
+}
+.of p{
+     font-size: 13px;
+    color:rgb(186, 186, 3);
+}
+.list{
+    width: 100%;
+    height: 90px;
+    display: flex;
+align-items: center;
+padding: 14px;
+}
+.list li{
+    font-size: 15px;
+}
+.discrip{
+    width: 100%;
+    height: 100px;
+    display: flex;
+align-items: center;
+}
+.discrip p{
+    font-size: 15px;
+}
+.B{
+    width: 100%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+.quantity{
+    height: 99%;
+    width: 25%;
+    margin: 5px;
+    padding: 6px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: black solid 0.5px;
+}
+.quantity p i{
+    font-size: 15px;
+}
+.B button{
+    width: 75%;
+    height: 99%;
+    padding: 6px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: yellow;
+    color: black;
+    font-size: 17px;
+    transition: 0.3s ease-in;
+}
+.B button:hover{
+    border: black solid 0.5px;
+    border-radius: 5px;
+}
+.buy{
+     width: 100%;
+    height: 45px;
+}
+.buy button{
+    height: 100%;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    color: black;
+    font-size: 17px;
+    border-radius: 5px;
+    border: black solid 0.5px;
+    transition: 0.3s ease-in;
+}
+.buy button:hover{
+    background-color: yellow;
+}
+.about{
+    width: 100%;
+    height: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+}
+.about h3 {
+    font-weight: 300;
+    font-size: 12px;
+    color: black;
+}
+.us{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+.us h2{
+    color: black;
+    font-size: 30px;
+    font-weight: 500;
+}
+.we{
+    width: 70%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+}
+.we h3{
+     font-weight: 300;
+    font-size: 12px;
+    color: black;
+}
+.paragrap {
+    width: 70%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+}
+.paragrap p{
+    font-size: 12px;
+    color: black;
+}
+.paragrap2 {
+    width: 75%;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 5px;
+}
+.paragrap2 p{
+    font-size: 12px;
+    color: black;
+}
+.paragrap3 {
+    width: 75%;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+}
+.paragrap3 p{
+    font-size: 12px;
+    color: black;
+}
+.contact{
+    width: 100%;
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.touch{
+    width: 49%;
+    height: 600px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: white;
+} 
+.touch h1{
+    color: black;
+    font-size: 35px;
+}
+.discription{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+}
+.discription p{
+    color: black;
+    font-size: 18px;
+}
+.info{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.info p{
+    color: black;
+    font-size: 15;
+}
+.info i{
+    color: black;
+    font-size: 20px !important;
+}
+.social{
+    width: 30%;
+    height: 50px;
+    margin: 5px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.social i{
+    columns: black;
+    font-size: 30px;
+}
+
+.form {
+    width: 49%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+}
+
+.form form {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #14100E;
+}
+
+.form input,
+.form select {
+    width: 100%;
+    padding:12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    font-size: 15px;
+}
+.form button {
+    width: 100%;
+    padding: 12px;
+    color: black;
+    background-color: white;
+    border: black solid 0.5px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.form button:hover{
+    background-color: yellow;
+    transition: 0.3s ease-in ;
+}
+
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        justify-content: space-between;
+        padding: 0 12px;
+        gap: 10px;
+    }
+    .navbar .logo {
+        position: static;
+        flex-shrink: 0;
+        margin: 0;
+    }
+    .navbar .SB {
+        flex: 1;
+        width: auto;
+        min-width: 0;
+        justify-content: flex-start;
+        padding: 0 14px;
+        gap: 8px;
+    }
+    .navbar .SB i {
+        position: static;
+        font-size: 16px;
+    }
+    .navbar .SB p {
+        font-size: 14px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .icon {
+        position: static;
+        width: auto;
+        gap: 14px;
+        flex-shrink: 0;
+    }
+    .icon i {
+        font-size: 20px;
+    }
+    .response {
+        display: block;    
+        position: static;
+        font-size: 24px;
+        cursor: pointer;
+        flex-shrink: 0;
+    }
+
+    .contentbar {
+        display: none;
+        flex-direction: column;
+        height: auto;
+        gap: 0;
+        padding: 6px 0;
+    }
+    .contentbar.active {
+        display: flex;
+    }
+    .contentbar a {
+        width: 100%;
+        margin: 0;
+        padding: 13px 20px;
+        justify-content: center;
+        font-size: 16px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+    }
+    .contentbar a:last-child {
+        border-bottom: none;
+    }
+
+    .disclaimer {
+        height: auto;
+        padding: 8px 12px;
+        text-align: center;
+    }
+    .disclaimer a {
+        font-size: 13px;
+    }
+
+    .hero-section {
+        height: auto;
+        padding: 12px;
+    }
+    .child,
+    .child1 {
+        height: 420px;
+    }
+
+    .trust {
+        height: auto;
+        padding: 25px 15px;
+        gap: 8px;
+    }
+    .h,
+    .p {
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+    .h h1 { font-size: 30px; }
+    .p p  { font-size: 18px; }
+
+    .proves {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 15px 10px 25px;
+    }
+    .prove {
+        width: 30%;
+        height: auto;
+        padding: 12px 6px;
+        text-align: center;
+    }
+    .prove h1 { font-size: 20px; }
+
+    .flash {
+        height: auto;
+        padding: 20px 15px 10px;
+    }
+    .flash p {
+        position: static;
+        font-size: 32px;
+        padding: 0;
+    }
+
+    .cards {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+        padding: 10px;
+    }
+    .card,
+    .card1 {
+        width: 31%;
+        height: auto;
+        padding: 10px 8px 14px;
+        margin: 0;
+    }
+    .card img,
+    .card1 img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        margin: 6px 0;
+        border-radius: 12px;
+    }
+    .card h3,
+    .card1 h3 {
+        height: auto;
+        font-size: 16px;
+    }
+    .card p,
+    .card1 p {
+        height: auto;
+    }
+    .card button,
+    .card1 button {
+        height: auto;
+        padding: 10px;
+    }
+    .card button a,
+    .card1 button a,
+    button a {
+        font-size: 16px;
+    }
+
+    .testimonial {
+        height: auto;
+        padding: 20px 10px;
+    }
+    .T { width: 100%; }
+    .T p { font-size: 32px; }
+    .review {
+        height: auto;
+    }
+    .Review {
+        height: auto;
+        padding: 15px 10px;
+    }
+    .Review .pic {
+        width: 80px;
+        height: 80px;
+    }
+    .Review p { font-size: 15px; }
+
+    .lastpic {
+        height: auto;
+    }
+
+    .product {
+        height: auto;
+        align-items: flex-start;
+        padding: 10px;
+    }
+    .PP {
+        height: 420px;
+    }
+    .Pdetail {
+        height: auto;
+    }
+    .list,
+    .discrip {
+        height: auto;
+        padding: 8px 14px;
+    }
+
+    .footer {
+        height: auto;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        padding: 20px 10px;
+    }
+    .a,
+    .d {
+        width: 100%;
+        height: auto;
+        padding-bottom: 15px;
+    }
+    .b,
+    .c {
+        width: 48%;
+        height: auto;
+    }
+    .footer p { font-size: 17px; }
+
+    .about {
+        height: auto;
+        padding: 15px;
+    }
+    .paragrap,
+    .paragrap2,
+    .paragrap3,
+    .we {
+        width: 100%;
+        height: auto;
+    }
+    .paragrap p,
+    .paragrap2 p,
+    .paragrap3 p,
+    .about h3,
+    .we h3 {
+        font-size: 14px;
+    }
+
+    .contact {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+    .touch {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+    .info,
+    .discription {
+        height: auto;
+    }
+    .info p { font-size: 15px; }
+    .social {
+        width: auto;
+    }
+    .form {
+        width: 100%;
+        height: auto;
+        padding: 25px 0;
+        margin: 10px 0;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .child {
+        width: 100%;
+        height: 260px;
+    }
+    .child1 {
+        width: 100%;
+        height: 110px;
+        flex-direction: row;
+        gap: 8px;
+    }
+    .hero-section .SB,
+    .hero-section .SB1,
+    .hero-section .SB2 {
+        flex: 1;
+        width: auto;
+        height: 100%;
+    }
+
+    .h h1 { font-size: 24px; }
+    .p p  { font-size: 15px; }
+
+    .prove {
+        width: 47%;
+    }
+    .prove i  { font-size: 32px; }
+    .prove h1 { font-size: 17px; }
+    .prove p  { font-size: 13px; text-align: center; }
+
+    .flash p { font-size: 26px; }
+
+    .cards { gap: 10px; }
+    .card,
+    .card1 {
+        width: 47%;
+    }
+    .card img,
+    .card1 img {
+        height: 150px;
+    }
+    .card h3,
+    .card1 h3 {
+        font-size: 14px;
+    }
+    .card button a,
+    .card1 button a,
+    button a {
+        font-size: 14px;
+    }
+    .sale,
+    .out {
+        width: auto;
+        padding: 0 10px;
+        font-size: 11px;
+    }
+ 
+    .review {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    .Review {
+        width: 95%;
+        background-color: white;
+        border-radius: 14px;
+    }
+    .T p { font-size: 26px; }
+
+    .product {
+        flex-direction: column;
+        align-items: center;
+    }
+    .PP {
+        width: 100%;
+        height: 320px;
+    }
+    .Pdetail {
+        width: 100%;
+        padding: 15px 8px;
+    }
+    .Pdetail h1 { font-size: 20px; }
+    .save {
+        height: auto;
+        flex-wrap: wrap;
+    }
+    .sav,
+    .of {
+        width: auto;
+    }
+    .quantity { width: 30%; }
+    .B button { font-size: 15px; }
+    .catchline {
+        height: auto;
+        padding: 10px 12px;
+    }
+    .catchline p {
+        position: static;
+    }
+
+
+    .footer {
+        flex-direction: column;
+    }
+    .b,
+    .c {
+        width: 100%;
+        padding-bottom: 10px;
+    }
+    .b h3,
+    .c h3,
+    .d h3 {
+        margin: 12px 0 8px;
+        font-size: 20px;
+    }
+    .logo2 {
+        width: 150px;
+        height: 60px;
+        margin: 10px 0;
+    }
+    .footer p { font-size: 15px; }
+    .d form {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+    .d input {
+        max-width: 100%;
+    }
+    .arrowup {
+        width: 42px;
+        height: 42px;
+        bottom: 15px;
+        right: 15px;
+    }
+
+    .touch h1 { font-size: 28px; }
+    .discription p { font-size: 15px; }
+    .form form { width: 90%; }
+}
+
+@media screen and (max-width: 480px) {
+
+    .navbar { padding: 0 8px; gap: 8px; }
+    .navbar .logo {
+        width: 90px;
+        height: 32px;
+    }
+    .navbar .SB {
+        height: 36px;
+        padding: 0 10px;
+    }
+    .navbar .SB p { font-size: 12px; }
+    .icon { gap: 10px; }
+    .icon i { font-size: 17px; }
+    .response { font-size: 22px; }
+
+    .disclaimer a { font-size: 11px; }
+
+    .child { height: 200px; }
+    .child1 { height: 85px; }
+
+    .h h1 { font-size: 21px; }
+    .proves { gap: 4px; }
+    .prove { width: 48%; }
+    .prove h1 { font-size: 15px; }
+
+    .flash p,
+    .T p { font-size: 22px; }
+
+    .card,
+    .card1 { width: 48%; padding: 8px 5px 12px; }
+    .card img,
+    .card1 img { height: 120px; }
+    .card h3,
+    .card1 h3 { font-size: 13px; }
+    .card p,
+    .card1 p { font-size: 12px; }
+    .card span,
+    .card1 span { font-size: 14px; }
+    .card button,
+    .card1 button { padding: 8px; }
+    .card button a,
+    .card1 button a,
+    button a { font-size: 13px; }
+
+    .PP { height: 260px; }
+    .Pdetail h1 { font-size: 18px; }
+    .price p { font-size: 18px; }
+    .quantity { width: 35%; }
+
+    .Review p { font-size: 14px; }
+    .Review h3 { font-size: 20px; }
+
+    .touch { padding: 15px; }
+    .touch h1 { font-size: 24px; }
+    .info p { font-size: 14px; }
+    .social i { font-size: 26px; }
+}
